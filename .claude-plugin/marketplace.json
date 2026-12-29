@@ -1,0 +1,12 @@
+{
+  "name": "ayush-mandloi",
+  "description": "Design skills for Claude Code by Ayush Mandloi.",
+  "owner": { "name": "Ayush Mandloi" },
+  "plugins": [
+    {
+      "name": "design-agent-skills",
+      "source": "./",
+      "description": "Skills for design work in Claude Code that stop and ask before they decide for you."
+    }
+  ]
+}

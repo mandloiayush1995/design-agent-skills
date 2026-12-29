@@ -1,0 +1,9 @@
+{
+  "name": "design-agent-skills",
+  "description": "Skills for design work in Claude Code that stop and ask before they decide for you.",
+  "version": "1.0.0",
+  "author": { "name": "Ayush Mandloi", "url": "https://ayushmandloi.vercel.app" },
+  "homepage": "https://ayushmandloi.vercel.app/repo",
+  "repository": "https://github.com/mandloiayush1995/design-agent-skills",
+  "license": "MIT"
+}
