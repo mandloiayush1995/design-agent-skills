@@ -4,17 +4,7 @@ I'm Ayush, a product designer. I wrote these skills for design work in Claude Co
 
 ## From a PRD to checked screens
 
-`design-pipeline-orchestrator` runs four skills in order.
-
-```mermaid
-flowchart LR
-  A[PRD, moodboard, design system] --> B[Brief]
-  B -->|Your call| C[Screens]
-  C --> D[Check]
-  D -->|Needs revision| E[Fix]
-  E -->|Once| D
-  D -->|Ready| F[Done]
-```
+[design-pipeline-orchestrator](skills/design-pipeline-orchestrator/SKILL.md) runs four skills in order.
 
 | Step | Skill | What it does | Where it waits |
 | --- | --- | --- | --- |
